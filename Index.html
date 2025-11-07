@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Garcia // Portifólio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Joan&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <div class="cabecalho">
+        <img src="Logo.png" alt="">
+        <nav>
+            <a class="Sobre" href="#textSobre">
+                <h1>Sobre mim //</h1>
+            </a>
+            <a class="Habilidades" href="#textHabilidades">
+                <h1>Habilidades // </h1>
+            </a>
+            <a class="Projetos" href="#abaProjetos">
+                <h1>Projetos //</h1>
+            </a>
+            <a class="Contato" href="#formContato">
+                <h1>Contato</h1>
+            </a>
+            <a class="GitHub" href="https://github.com/diego22401" target="_blank">
+                <h1>GitHub</h1>
+            </a>
+            <label class="dark">
+                <input type="checkbox" id="dark-toggle">
+                <span class="darkmode"></span>
+            </label>
+        </nav>
+    </div>
+    <nav id="Boas">
+        <div class="welcome">
+            <img src="Ola.png" alt="">
+        </div>
+        <div class="texto">
+            <h1 class="eu">Eu sou o </h1>
+            <h1 class="Diego"></h1>
+            <h1 class="dev">Desenvolvedor-web</h1>
+        </div>
+    </nav>
+    <div class="sobremim">
+        <h1 id="textSobre">SOBRE MIM</h1>
+        <img class="DgGatao" src="DgGatao.jpeg" alt="">
+
+        <p>
+            Meu nome é Diego Mario Ramos Garcia, tenho 17 anos e curso o 2º ano do Ensino Médio no Colégio Cotemig, onde
+            estou aprofundando meus conhecimentos na área de tecnologia. Tenho experiência com programação em HTML, CSS,
+            C e C#, além de conhecimentos em bases de dados. Sou dedicado, curioso e sempre busco evoluir tecnicamente e
+            pessoalmente. No mundo da programação é tudo novo para mim, mas pretendo melhorar muito ainda!
+
+        </p>
+    </div>
+    <div class="container">
+        <h1 class="skl" id="textHabilidades">HABILIDADES</h1>
+        <div class="skills">
+            <div class="line_one">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">C#</div>
+                <div class="skill">MySQL</div>
+            </div>
+            <div class="line_two">
+                <div class="skill">Inglês intermediário</div>
+                <div class="skill">Espanhol Básico</div>
+                <div class="skill">Figma</div>
+                <div class="skill">Canva</div>
+            </div>
+
+
+        </div>
+    </div>
+
+        <div class="Abapro" id="abaProjetos">
+            <div id="flex">
+                <img class="Dg" src="image 1.png" alt="">
+                <img class="p2" src="image 2.png" alt="">
+
+            </div>
+            
+
+
+            <div id="flex2">
+                <img class="p3" src="image 5.png" alt="">
+                <img class="p4" src="image 6.png" alt="">
+            </div>
+           
+            <div class="contact-form" id="formContato">
+                <h1>ENTRE EM CONTATO</h1>
+                <form action="#" method="post" id="contactForm">
+                    <label for="nome">NOME:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+                    <label for="telefone">TELEFONE:</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required>
+
+                    <label for="email">EMAIL:</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu email" required>
+
+                    <label for="mensagem">MENSAGEM:</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem" required></textarea>
+
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+    </div>
+
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Mensagem Enviada!</h2>
+            <p>Obrigado pelo contato. Retornarei em breve!</p>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Diego Garcia - Desenvolvedor Web</p>
+            <div class="footer-links">
+                <a href="mailto:diego@email.com">diegomario120@gmail.com</a>
+                <a href="tel:+5511999999999">(31) 99860-9758</a>
+                <a href="https://github.com/diego22401" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+
+</html>
